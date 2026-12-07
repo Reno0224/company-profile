@@ -5,6 +5,9 @@ import { ItsolutionSection } from "./home/partials/it-solution";
 import { OurProcess } from "./home/partials/our-process";
 import { Services } from "./home/partials/service";
 import { Industry } from "./home/partials/industry";
+import { Project } from "./home/partials/project";
+import { Testimonials } from "./home/partials/testimonials";
+import { Faq } from "./home/partials/faq";
 
 export default function Home() {
   return (
@@ -14,8 +17,11 @@ export default function Home() {
       <TrustedCompanies />
       <ItsolutionSection />
       <OurProcess />
-      <Services/>
-      <Industry/>``
+      <Services />
+      <Industry />
+      <Project />
+      <Testimonials />
+      <Faq />
     </div>
   );
 }
