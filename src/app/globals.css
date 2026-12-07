@@ -232,6 +232,12 @@ body {
 
     @apply max-w-302 pr-6 pl-6;
   }
+
+  .custom-container-2 {
+    margin: 0 auto;
+
+    @apply max-w-312 pr-6 pl-6;
+  }
 }
 
 @utility flex-center {
