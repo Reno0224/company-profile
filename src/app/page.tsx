@@ -8,6 +8,8 @@ import { Industry } from "./home/partials/industry";
 import { Project } from "./home/partials/project";
 import { Testimonials } from "./home/partials/testimonials";
 import { Faq } from "./home/partials/faq";
+import { Contact } from "./home/partials/contact";
+import { Footer } from "./home/partials/footer";
 
 export default function Home() {
   return (
@@ -22,6 +24,8 @@ export default function Home() {
       <Project />
       <Testimonials />
       <Faq />
+      <Contact />
+      <Footer />
     </div>
   );
 }
